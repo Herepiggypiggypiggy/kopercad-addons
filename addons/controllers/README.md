@@ -4,7 +4,7 @@ Virtual operator controllers for KoperCAD's live view. Version 0.2.0, publisher 
 add-on API 2.
 
 <p align="center">
-  <img src="../../docs/images/controllers-radio-panel.png" alt="The Radio panel of the Controllers add-on: E-stop, reset E-stop, stop, main/start, hoist select and two-step rockers" width="760">
+  <img src="../../docs/images/radio-hoist-up.png" alt="The Radio panel of the Controllers add-on: E-stop, reset E-stop, stop, main/start, hoist select and two-step rockers" width="760">
 </p>
 
 ## What it does

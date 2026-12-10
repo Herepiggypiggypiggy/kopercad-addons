@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/lockup.png" alt="KoperCAD by KoperVonk" width="420">
+  <img src="docs/images/lockup-addons.png" alt="KoperCAD Add-ons" width="420">
 </p>
 
 # KoperCAD add-ons
@@ -9,9 +9,9 @@ local-first electrical CAD program. Add-ons are not part of the installer, the p
 build: the base program stays small, and you install only the kits you want.
 
 <p align="center">
-  <img src="docs/images/addons-available.png" alt="The KoperCAD Add-ons window with the Available list at the bottom left showing Controllers 0.2.0 and an Install button" width="760">
+  <img src="docs/images/radio-hoist-up.png" alt="KoperCAD with the Controllers add-on: the Radio panel on the right with main on and the hoist rocker held at step 2, the Up slow and Up fast lamps lit, next to the radio hoist schematic" width="760">
   <br>
-  <sub>File &gt; Add-ons... lists what is on offer under <b>Available</b>. Nothing is fetched until you press Refresh.</sub>
+  <sub>The Controllers add-on at work: the Radio panel next to a hoist schematic, main on, hoist rocker held at step 2.</sub>
 </p>
 
 ## Available kits
@@ -22,6 +22,20 @@ build: the base program stays small, and you install only the kits you want.
 
 More kits are listed here as they are published. The program reads [`index.json`](index.json), which is
 the source of truth for versions, sizes and checksums.
+
+## In progress
+
+Planned kits. Each one brings its own examples, templates, wizards, part libraries and lessons; the engines,
+checks and standards stay in KoperCAD itself. None of these can be installed yet.
+
+| Kit | What it will add |
+| --- | --- |
+| **Crane kit** | Overhead, gantry and jib crane examples and templates, a crane configurator, hoist, brake and travel drive part libraries, and a crane lesson pack. |
+| **PLC and controllers** | Vendor I/O module libraries (Siemens, Beckhoff, WAGO, Rockwell and more) with family profiles, plus wizards for I/O, 24 V budget, bus topology and analog loops. |
+| **Building and installation** | Board and circuit wizards for houses and apartments, a room load list, RCD, selectivity and voltage-drop rules as editable data, an installation check pack and an Installation lesson track. |
+| **Process and pumping** | Pump station, water treatment and ventilation examples, a pump station configurator, level, pressure and flow part libraries, and a Process lesson track. |
+| **Conveyors and packaging** | Conveyor, bottle filling, packaging and sortation lines, belt and roller drive parts, and conveyor and packaging templates. |
+| **MCC and switchgear** | A lineup configurator for motor control centres and distribution boards, a feeder wizard, starter sizing and a 3D lineup walkthrough with withdrawable units. |
 
 ## Install an add-on
 
@@ -55,12 +69,13 @@ still checked: the catalogue holds the SHA-256 of every package and the program 
 match. Once the key exists the publish workflow signs packages automatically and the prompt will show the
 publisher as verified. See `docs/design/addons-signing.md` in the main repository.
 
-## What it looks like in use
+## More of the Controllers add-on
 
 <p align="center">
-  <img src="docs/images/controllers-radio-panel.png" alt="KoperCAD with the Controllers add-on installed: the Radio panel docked on the right with E-stop, main/start, a hoist selector and two-step rockers" width="760">
+  <img src="docs/images/radio-contacts.png" alt="The Contacts tab of the Radio panel: which slow and fast contacts a two-step rocker closes at off, step 1 and step 2" width="380">
+  <img src="docs/images/radio-keys.png" alt="The Keys tab of the Radio panel: the keyboard map for the radio controls" width="380">
   <br>
-  <sub>The Controllers add-on: the Radio panel next to the Add-ons window. Press a rocker and the signals follow.</sub>
+  <sub>Contacts shows what a two-step rocker closes; Keys is the keyboard map. Both tabs belong to the add-on, not the base program.</sub>
 </p>
 
 ## How this repository works
