@@ -1,0 +1,2 @@
+*.kcaddon
+!packages/*.kcaddon

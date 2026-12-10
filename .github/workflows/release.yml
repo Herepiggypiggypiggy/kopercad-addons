@@ -1,0 +1,26 @@
+name: release
+
+# Push a tag named <id>-<version> (for example controllers-0.2.0) and this workflow creates the release
+# of that name with packages/<id>-<version>.kcaddon attached. It does not touch index.json: the index
+# row points at the raw file today; to move to release addresses, rewrite the row with
+# `scripts/update_index.py packages/<file>` (without --raw) in a pull request after the release exists.
+on:
+  push:
+    tags: ["*-[0-9]*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          file="packages/$TAG.kcaddon"
+          [ -f "$file" ] || { echo "$file not found" >&2; exit 1; }
+          gh release create "$TAG" "$file" --title "$TAG" --notes "Add-on package $TAG."

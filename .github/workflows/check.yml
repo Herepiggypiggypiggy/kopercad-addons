@@ -1,0 +1,39 @@
+name: check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: index.json is well formed
+        run: |
+          python3 - <<'PY'
+          import json, re
+          idx = json.load(open("index.json"))
+          assert idx["format"] == 1
+          prefixes = ("https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/",
+                      "https://raw.githubusercontent.com/Herepiggypiggypiggy/kopercad-addons/")
+          seen = set()
+          for r in idx["addons"]:
+              assert re.fullmatch(r"[a-z][a-z0-9-]{1,47}", r["id"]), r["id"]
+              assert re.fullmatch(r"[0-9a-f]{64}", r["sha256"]), r["id"]
+              assert 0 < r["size"] <= 64 * 1024 * 1024, r["id"]
+              assert r["url"].startswith(prefixes) and r["url"].endswith(".kcaddon"), r["id"]
+              key = (r["id"], r["version"])
+              assert key not in seen, key
+              seen.add(key)
+          print(len(idx["addons"]), "rows ok")
+          PY
+      - name: every add-on in the index has a folder
+        run: |
+          python3 - <<'PY'
+          import json, os
+          for r in json.load(open("index.json"))["addons"]:
+              assert os.path.isfile(f"addons/{r['id']}/README.md"), r["id"]
+          PY
+      - run: python3 -m py_compile scripts/update_index.py
