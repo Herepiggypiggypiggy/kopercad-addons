@@ -9,9 +9,9 @@ local-first electrical CAD program. Add-ons are not part of the installer, the p
 build: the base program stays small, and you install only the kits you want.
 
 <p align="center">
-  <img src="docs/images/radio-hoist-up.png" alt="KoperCAD with the Controllers add-on: the Radio panel on the right with main on and the hoist rocker held at step 2, the Up slow and Up fast lamps lit, next to the radio hoist schematic" width="760">
+  <img src="docs/images/radio-hoist-up.png" alt="The Radio panel of the Controllers add-on with main on and the hoist rocker held at step 2, the Up slow and Up fast lamps lit" width="320">
   <br>
-  <sub>The Controllers add-on at work: the Radio panel next to a hoist schematic, main on, hoist rocker held at step 2.</sub>
+  <sub>The Controllers add-on at work: main on, hoist rocker held at step 2, the Up slow and Up fast lamps lit.</sub>
 </p>
 
 ## Available kits
@@ -60,22 +60,12 @@ setting `KOPERCAD_ADDON_INDEX` to an https address or a file path.
   <img src="docs/images/addons-installed.png" alt="The Add-ons window after installing Controllers 0.2.0: on, what it may do, what it adds and the checked files" width="760">
 </p>
 
-## Signing: unsigned for now
-
-Packages can carry an Ed25519 signature from the publisher. The KoperVonk signing key has not been created yet,
-so **all packages here are currently published unsigned**. The program says so in the install prompt ("Unsigned,
-from file: the package has no signature") and asks for the explicit **I trust this file** tick. Integrity is
-still checked: the catalogue holds the SHA-256 of every package and the program refuses a download that does not
-match. Once the key exists the publish workflow signs packages automatically and the prompt will show the
-publisher as verified. See `docs/design/addons-signing.md` in the main repository.
-
 ## More of the Controllers add-on
 
 <p align="center">
-  <img src="docs/images/radio-contacts.png" alt="The Contacts tab of the Radio panel: which slow and fast contacts a two-step rocker closes at off, step 1 and step 2" width="380">
-  <img src="docs/images/radio-keys.png" alt="The Keys tab of the Radio panel: the keyboard map for the radio controls" width="380">
+  <img src="docs/images/radio-contacts.png" alt="The Contacts tab of the Radio panel: which slow and fast contacts a two-step rocker closes at off, step 1 and step 2" width="320">
   <br>
-  <sub>Contacts shows what a two-step rocker closes; Keys is the keyboard map. Both tabs belong to the add-on, not the base program.</sub>
+  <sub>The Contacts tab shows what a two-step rocker closes. The tab belongs to the add-on, not the base program.</sub>
 </p>
 
 ## How this repository works
