@@ -25,17 +25,80 @@ the source of truth for versions, sizes and checksums.
 
 ## In progress
 
-Planned kits. Each one brings its own examples, templates, wizards, part libraries and lessons; the engines,
-checks and standards stay in KoperCAD itself. None of these can be installed yet.
+Planned kits, not installable yet. Each one will bring its own examples, templates, wizards, part libraries
+and lessons; the engines, checks and standards stay in KoperCAD itself, so a project always opens without any
+kit. Every number the kits compute is tagged exact or estimate, and part rows carry their source.
 
-| Kit | What it will add |
-| --- | --- |
-| **Crane kit** | Overhead, gantry and jib crane examples and templates, a crane configurator, hoist, brake and travel drive part libraries, and a crane lesson pack. |
-| **PLC and controllers** | Vendor I/O module libraries (Siemens, Beckhoff, WAGO, Rockwell and more) with family profiles, plus wizards for I/O, 24 V budget, bus topology and analog loops. |
-| **Building and installation** | Board and circuit wizards for houses and apartments, a room load list, RCD, selectivity and voltage-drop rules as editable data, an installation check pack and an Installation lesson track. |
-| **Process and pumping** | Pump station, water treatment and ventilation examples, a pump station configurator, level, pressure and flow part libraries, and a Process lesson track. |
-| **Conveyors and packaging** | Conveyor, bottle filling, packaging and sortation lines, belt and roller drive parts, and conveyor and packaging templates. |
-| **MCC and switchgear** | A lineup configurator for motor control centres and distribution boards, a feeder wizard, starter sizing and a 3D lineup walkthrough with withdrawable units. |
+### Crane kit
+
+- **Live 3D crane simulation**: bridge, trolley and hoist moving in 3D, driven by the real motor, drive and
+  brake simulation and tied to the schematic, the radio and the Cogs logic.
+- **Crane configurator**: type, capacity, duty class, speeds and drives in; sized motors, brakes, drives,
+  protection and cables out, plus schematic, cabinet, 3D scene, report and safety functions.
+- **Examples and templates**: overhead single and double girder, jib, gantry, monorail and two cranes on one
+  runway, each with a walkthrough and a fault-finding project.
+- **Duty class and motor check**, a retrofit helper and a runway and approach-distance editor.
+- **Parts, Cogs and safety**: hoist and brake motors, drives, radios and limit switches; Cogs for two-speed
+  hoist, slack rope, overload and anti-collision; a safety function set (E-stop, ultimate limits, brake
+  monitoring, STO/SS1).
+- **Lessons and reports**: a crane lesson track from anatomy to commissioning, a data sheet and inspection
+  checklists.
+
+### PLC and controllers
+
+- **Vendor module libraries** for Siemens, Beckhoff, WAGO, Phoenix Contact, Rockwell, Mitsubishi and Omron,
+  with channels, supply currents, heat and a source on every row.
+- **Wizards** for I/O planning, the 24 V power budget, bus topology (PROFINET, EtherCAT, Modbus, IO-Link) and
+  analog loops, each producing ordinary drawn pages and I/O lists.
+- **Examples and templates** per family, such as a compact machine PLC, remote I/O and a safety PLC cell.
+- **Cogs and exports**: analog loop, remote I/O node and bus-lost behaviour; tag lists per family.
+- **PLC lesson track** from addressing and analog signals to fault finding and retrofit.
+
+### Building and installation
+
+- **Board wizard**: supply, rooms and loads in; a complete distribution board out, with schematic, cable
+  sizing, phase balance, cabinet layout, labels and a check report. Plus a circuit wizard and a room load list.
+- **Checks** for RCD type and leakage, selectivity, voltage drop, spare ways and disconnection time, driven by
+  editable rule tables marked verified or unverified.
+- **Examples**: apartment and house boards (heat pump, PV, EV charger), a small office, a shop and a meter
+  cabinet with a sub-board.
+- **Part libraries** for MCBs, RCDs, RCBOs, surge arresters and modular enclosures, and a door schedule and
+  inspection record.
+- **Installation lesson track**.
+
+### Process and pumping
+
+- **Pump station configurator**: duty point, pump and drive choice, duty/standby scheme, level control and
+  wet-well size in; a full project and a running simulation out, with levels filling and pumps alternating.
+- **Calculations** (estimates, tested against hand values): pump and system curves, affinity laws, NPSH
+  margin, starts per hour and motor start dip.
+- **Examples**: pump station, water treatment plant and ventilation unit, with water treatment and
+  ventilation configurators to follow.
+- **Part libraries**, a Process lesson track and safety functions such as dry-run and high-level.
+
+### Conveyors and packaging
+
+- **Live 3D line simulation**: products ride belts and rollers, queue, accumulate, jam and exit, with
+  sensors, stations and counters tied to the schematic, Cogs and PLC program, plus fault injection.
+- **Line configurator**: sections, drives, sensors and accumulation in; schematic, sized drives, cabinet, 3D
+  scene and a throughput report out.
+- **Examples**: conveyor line, bottle filling line with PLC program, packaging line and sorting line.
+- **Parts, Cogs and safety**: gear motors, sensors and pull cords; zero-pressure and jam logic; e-stop and
+  pull-cord zones.
+- **Throughput and buffer check** and a Machines lesson track.
+
+### MCC and switchgear
+
+- **Lineup configurator**: supply and a feeder table (pasted or imported from Excel) in; protection, starters,
+  cables, schematic pages, sectioned cabinet layout, busbar and heat out. Plus a main distribution board
+  configurator and a feeder wizard.
+- **3D lineup walkthrough**: section by section, doors open, withdrawable units racked in and out, busbar
+  cutaways.
+- **Simulation**: staggered and priority starts with the live voltage dip, trips and restoration, and a
+  maintenance isolation trainer.
+- **Examples**: a 21-feeder production hall MCC, a drawer-type MCC, a main distribution board, a process
+  plant MCC and a generator change-over board.
+- **Parts and lessons**: withdrawable units, busbars, breakers and soft starters; an MCC and switchgear track.
 
 ## Install an add-on
 
