@@ -28,6 +28,7 @@ def main():
     ap.add_argument("package")
     ap.add_argument("--index", default="index.json")
     ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", "Herepiggypiggypiggy/kopercad-addons"))
+    ap.add_argument("--raw", action="store_true", help="use the raw.githubusercontent.com address of packages/<file> on main instead of the release address")
     args = ap.parse_args()
 
     with zipfile.ZipFile(args.package) as z:
@@ -50,7 +51,8 @@ def main():
         "requires_addons": list(a.get("requires_addons", [])),
         "size": len(data),
         "sha256": hashlib.sha256(data).hexdigest(),
-        "url": f"https://github.com/{args.repo}/releases/download/{tag}/{name}",
+        "url": (f"https://raw.githubusercontent.com/{args.repo}/main/packages/{name}" if args.raw
+                else f"https://github.com/{args.repo}/releases/download/{tag}/{name}"),
     }
     index = json.load(open(args.index, encoding="utf-8"))
     index["addons"] = [r for r in index["addons"] if (r["id"], r["version"]) != (row["id"], row["version"])]

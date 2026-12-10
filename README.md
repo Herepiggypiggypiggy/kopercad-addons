@@ -135,6 +135,7 @@ setting `KOPERCAD_ADDON_INDEX` to an https address or a file path.
 
 ```
 index.json                  the catalogue the program reads (format 1)
+packages/<id>-<version>.kcaddon   the package files the index points at
 addons/<id>/README.md       one folder per add-on: what it does and where its source lives
 scripts/update_index.py     adds a package's row (version, size, sha256, url) to index.json
 .github/workflows/

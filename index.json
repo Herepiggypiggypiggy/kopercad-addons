@@ -1,5 +1,19 @@
 {
   "format": 1,
   "updated": "2026-12-10",
-  "addons": []
+  "addons": [
+    {
+      "id": "controllers",
+      "name": "Controllers",
+      "version": "0.2.0",
+      "publisher": "KoperVonk",
+      "description": "Virtual operator controllers: a generic radio with rockers, E-stop and main/start, simulated by a sandboxed engine.",
+      "requires_app": ">=0.1.0",
+      "api_version": 2,
+      "requires_addons": [],
+      "size": 213625,
+      "sha256": "f1776e58e5f94dc83318301bbcfe7dce4f31ab7df059e492a50a2f58ce4a2d84",
+      "url": "https://raw.githubusercontent.com/Herepiggypiggypiggy/kopercad-addons/main/packages/controllers-0.2.0.kcaddon"
+    }
+  ]
 }
