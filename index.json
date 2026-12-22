@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "addons": [
     {
       "id": "controllers",
@@ -14,6 +14,19 @@
       "size": 213625,
       "sha256": "f1776e58e5f94dc83318301bbcfe7dce4f31ab7df059e492a50a2f58ce4a2d84",
       "url": "https://raw.githubusercontent.com/Herepiggypiggypiggy/kopercad-addons/main/packages/controllers-0.2.0.kcaddon"
+    },
+    {
+      "id": "crane-kit",
+      "name": "Crane kit",
+      "version": "0.1.0",
+      "publisher": "KoperVonk",
+      "description": "Overhead, gantry and jib cranes: examples, configurator, crane parts, Cogs, safety functions and lessons.",
+      "requires_app": ">=0.1.0",
+      "api_version": 3,
+      "requires_addons": [],
+      "size": 336282,
+      "sha256": "040fd7e90aee59688f4e2eddba18dc56fc7207a60992290ae3058141b47eb7f2",
+      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/crane-kit-0.1.0/crane-kit-0.1.0.kcaddon"
     }
   ]
 }
