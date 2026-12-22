@@ -53,6 +53,19 @@
       "size": 14407,
       "sha256": "865c12f4298067f6e5ab22fe41f66b9c21e35c119d93abbd7de6cdf9048c77f9",
       "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/mcc-kit-0.1.0/mcc-kit-0.1.0.kcaddon"
+    },
+    {
+      "id": "plc-kit",
+      "name": "PLC kit",
+      "version": "0.1.0",
+      "publisher": "KoperVonk",
+      "description": "PLC and bus modules for the Factory builder: Siemens S7-1500 controller station, ET 200SP remote I/O head and SCALANCE switch.",
+      "requires_app": ">=0.1.0",
+      "api_version": 3,
+      "requires_addons": [],
+      "size": 5277,
+      "sha256": "0cc748c7ac5e9ba275ca5a7655020b978a4efddb3c9c77f1c4192ba207551f01",
+      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/plc-kit-0.1.0/plc-kit-0.1.0.kcaddon"
     }
   ]
 }
