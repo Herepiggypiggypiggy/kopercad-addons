@@ -27,6 +27,19 @@
       "size": 336282,
       "sha256": "040fd7e90aee59688f4e2eddba18dc56fc7207a60992290ae3058141b47eb7f2",
       "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/crane-kit-0.1.0/crane-kit-0.1.0.kcaddon"
+    },
+    {
+      "id": "mcc-kit",
+      "name": "MCC and switchgear kit",
+      "version": "0.1.0",
+      "publisher": "KoperVonk",
+      "description": "Motor control centres and distribution boards: lineup configurator, feeder wizards, examples, parts, safety functions and lessons.",
+      "requires_app": ">=0.1.0",
+      "api_version": 3,
+      "requires_addons": [],
+      "size": 14407,
+      "sha256": "865c12f4298067f6e5ab22fe41f66b9c21e35c119d93abbd7de6cdf9048c77f9",
+      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/mcc-kit-0.1.0/mcc-kit-0.1.0.kcaddon"
     }
   ]
 }
