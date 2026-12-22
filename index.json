@@ -3,6 +3,19 @@
   "updated": "2026-12-22",
   "addons": [
     {
+      "id": "building-kit",
+      "name": "Building and installation kit",
+      "version": "0.1.0",
+      "publisher": "KoperVonk",
+      "description": "Distribution boards and installation circuits: machine modules for the Factory builder, and later wizards, examples, parts and lessons.",
+      "requires_app": ">=0.1.0",
+      "api_version": 3,
+      "requires_addons": [],
+      "size": 9180,
+      "sha256": "1b1007c0857bb0d01716f22026fdabd38995d48880e82508cd9bdc91f765ddf7",
+      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/building-kit-0.1.0/building-kit-0.1.0.kcaddon"
+    },
+    {
       "id": "controllers",
       "name": "Controllers",
       "version": "0.2.0",
