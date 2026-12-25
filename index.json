@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "addons": [
     {
       "id": "building-kit",
@@ -42,19 +42,6 @@
       "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/conveyor-kit-0.1.0/conveyor-kit-0.1.0.kcaddon"
     },
     {
-      "id": "crane-kit",
-      "name": "Crane kit",
-      "version": "0.1.0",
-      "publisher": "KoperVonk",
-      "description": "Overhead, gantry and jib cranes: examples, configurator, crane parts, Cogs, safety functions and lessons.",
-      "requires_app": ">=0.1.0",
-      "api_version": 3,
-      "requires_addons": [],
-      "size": 336282,
-      "sha256": "040fd7e90aee59688f4e2eddba18dc56fc7207a60992290ae3058141b47eb7f2",
-      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/crane-kit-0.1.0/crane-kit-0.1.0.kcaddon"
-    },
-    {
       "id": "mcc-kit",
       "name": "MCC and switchgear kit",
       "version": "0.1.0",
@@ -79,19 +66,6 @@
       "size": 5277,
       "sha256": "0cc748c7ac5e9ba275ca5a7655020b978a4efddb3c9c77f1c4192ba207551f01",
       "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/plc-kit-0.1.0/plc-kit-0.1.0.kcaddon"
-    },
-    {
-      "id": "plc-kit",
-      "name": "PLC kit",
-      "version": "0.3.0",
-      "publisher": "KoperVonk",
-      "description": "PLC kit: an I/O wizard that draws a full PLC cabinet from a signal list, a Siemens module library (S7-1200, S7-1500, ET 200SP, ET 200MP), and PLC and bus modules for the Factory builder.",
-      "requires_app": ">=0.1.0",
-      "api_version": 3,
-      "requires_addons": [],
-      "size": 26661,
-      "sha256": "b35ab129d50fdff3018fce10b024b094460f8033677b6a14602ccac7d44ab843",
-      "url": "https://github.com/Herepiggypiggypiggy/kopercad-addons/releases/download/plc-kit-0.3.0/plc-kit-0.3.0.kcaddon"
     },
     {
       "id": "process-pumping",
